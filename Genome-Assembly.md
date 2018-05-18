@@ -1,6 +1,6 @@
 ## 0.0 Before you start
 
-###0.1 Genome size
+### 0.1 Genome size
 Assembly requires knowing (or having an estimation of) the genome size of the species you are trying to assemble. The genome size of sea trout is 0.8gb. Genome sizes are often reported as C-values in picograms, which are the weight of the haploid gamete genomes of the species. The conversion looks like this:
 ```
 genome~size (bp) = (0.978 x 109) x DNA~content (pg)
