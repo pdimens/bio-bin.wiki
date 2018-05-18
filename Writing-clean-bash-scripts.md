@@ -1,4 +1,3 @@
-# Writing clean bash scripts
 While you don't need to know *everything* about `sh` or `bash` to write functional code, you'll find that like `R`, there are certain ways to write code that end up making life easier for you. This tutorial is meant to share some of those methods so you can have less headaches along the way. Remember to make your shell scripts executable with `chmod +x <script.name>`
 
 ## 1. Wrapping things up
